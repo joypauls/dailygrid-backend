@@ -1,70 +1,65 @@
 {
   "US48": {
     "latest": {
-      "date": "2026-12-18",
-      "updated": "2026-12-19 16:51",
+      "date": "2026-12-19",
+      "updated": "2026-12-20 17:12",
       "renewables": {
-        "megawatthours": 2514178,
-        "gigawatthours": 2514,
-        "percent": 20.74,
+        "megawatthours": 2911993,
+        "gigawatthours": 2912,
+        "percent": 24.92,
         "source": "Renewables"
       },
       "fossil_fuels": {
-        "megawatthours": 7149404,
-        "gigawatthours": 7149,
-        "percent": 58.97,
+        "megawatthours": 6291699,
+        "gigawatthours": 6292,
+        "percent": 53.84,
         "source": "Fossil Fuels"
       },
       "solar": {
-        "megawatthours": 638648,
-        "gigawatthours": 639,
-        "percent": 5.27,
+        "megawatthours": 664158,
+        "gigawatthours": 664,
+        "percent": 5.68,
         "source": "Solar"
       },
       "wind": {
-        "megawatthours": 1252243,
-        "gigawatthours": 1252,
-        "percent": 10.33,
+        "megawatthours": 1657009,
+        "gigawatthours": 1657,
+        "percent": 14.18,
         "source": "Wind"
       },
       "hydro": {
-        "megawatthours": 595365,
-        "gigawatthours": 595,
-        "percent": 4.91,
+        "megawatthours": 563215,
+        "gigawatthours": 563,
+        "percent": 4.82,
         "source": "Hydro"
       },
       "nuclear": {
-        "megawatthours": 2303701,
-        "gigawatthours": 2304,
-        "percent": 19.0,
+        "megawatthours": 2308521,
+        "gigawatthours": 2309,
+        "percent": 19.75,
         "source": "Nuclear"
       },
       "coal": {
-        "megawatthours": 1966897,
-        "gigawatthours": 1967,
-        "percent": 16.22,
+        "megawatthours": 1737635,
+        "gigawatthours": 1738,
+        "percent": 14.87,
         "source": "Coal"
       },
       "natural_gas": {
-        "megawatthours": 5163449,
-        "gigawatthours": 5163,
-        "percent": 42.59,
+        "megawatthours": 4544810,
+        "gigawatthours": 4545,
+        "percent": 38.89,
         "source": "Natural Gas"
       },
       "other": {
-        "megawatthours": 204053,
-        "gigawatthours": 204,
-        "percent": 1.68,
+        "megawatthours": 210592,
+        "gigawatthours": 211,
+        "percent": 1.8,
         "source": "Other"
       }
     },
     "history": {
       "total": [
-        {
-          "date": "2026-12-06",
-          "megawatthours": 10639574,
-          "gigawatthours": 10640
-        },
         {
           "date": "2026-12-07",
           "megawatthours": 11261362,
@@ -77,23 +72,23 @@
         },
         {
           "date": "2026-12-09",
-          "megawatthours": 11428743,
+          "megawatthours": 11429312,
           "gigawatthours": 11429
         },
         {
           "date": "2026-12-10",
-          "megawatthours": 11473789,
+          "megawatthours": 11473800,
           "gigawatthours": 11474
         },
         {
           "date": "2026-12-11",
-          "megawatthours": 11490009,
-          "gigawatthours": 11490
+          "megawatthours": 11490588,
+          "gigawatthours": 11491
         },
         {
           "date": "2026-12-12",
-          "megawatthours": 11009570,
-          "gigawatthours": 11010
+          "megawatthours": 11032675,
+          "gigawatthours": 11033
         },
         {
           "date": "2026-12-13",
@@ -117,83 +112,83 @@
         },
         {
           "date": "2026-12-17",
-          "megawatthours": 12265325,
+          "megawatthours": 12265454,
           "gigawatthours": 12265
         },
         {
           "date": "2026-12-18",
-          "megawatthours": 12083907,
-          "gigawatthours": 12084
+          "megawatthours": 12067870,
+          "gigawatthours": 12068
+        },
+        {
+          "date": "2026-12-19",
+          "megawatthours": 11687650,
+          "gigawatthours": 11688
         }
       ]
     }
   },
   "CISO": {
     "latest": {
-      "date": "2026-12-18",
-      "updated": "2026-12-19 16:51",
+      "date": "2026-12-19",
+      "updated": "2026-12-20 17:12",
       "renewables": {
-        "megawatthours": 211547,
-        "gigawatthours": 212,
-        "percent": 47.16,
+        "megawatthours": 221193,
+        "gigawatthours": 221,
+        "percent": 50.25,
         "source": "Renewables"
       },
       "fossil_fuels": {
-        "megawatthours": 195304,
-        "gigawatthours": 195,
-        "percent": 43.54,
+        "megawatthours": 172072,
+        "gigawatthours": 172,
+        "percent": 39.09,
         "source": "Fossil Fuels"
       },
       "solar": {
-        "megawatthours": 115865,
-        "gigawatthours": 116,
-        "percent": 25.83,
+        "megawatthours": 112891,
+        "gigawatthours": 113,
+        "percent": 25.65,
         "source": "Solar"
       },
       "wind": {
-        "megawatthours": 45765,
-        "gigawatthours": 46,
-        "percent": 10.2,
+        "megawatthours": 63458,
+        "gigawatthours": 63,
+        "percent": 14.42,
         "source": "Wind"
       },
       "hydro": {
-        "megawatthours": 33606,
-        "gigawatthours": 34,
-        "percent": 7.49,
+        "megawatthours": 28731,
+        "gigawatthours": 29,
+        "percent": 6.53,
         "source": "Hydro"
       },
       "nuclear": {
-        "megawatthours": 53504,
-        "gigawatthours": 54,
-        "percent": 11.93,
+        "megawatthours": 53469,
+        "gigawatthours": 53,
+        "percent": 12.15,
         "source": "Nuclear"
       },
       "coal": {
-        "megawatthours": 67,
+        "megawatthours": 62,
         "gigawatthours": 0,
         "percent": 0.01,
         "source": "Coal"
       },
       "natural_gas": {
-        "megawatthours": 194267,
-        "gigawatthours": 194,
-        "percent": 43.31,
+        "megawatthours": 170916,
+        "gigawatthours": 171,
+        "percent": 38.83,
         "source": "Natural Gas"
       },
       "other": {
-        "megawatthours": 17281,
+        "megawatthours": 17207,
         "gigawatthours": 17,
-        "percent": 3.85,
+        "percent": 3.91,
         "source": "Other"
       }
     },
     "history": {
       "total": [
-        {
-          "date": "2026-12-05",
-          "megawatthours": 449574,
-          "gigawatthours": 450
-        },
         {
           "date": "2026-12-06",
           "megawatthours": 419843,
@@ -258,76 +253,76 @@
           "date": "2026-12-18",
           "megawatthours": 446171,
           "gigawatthours": 446
+        },
+        {
+          "date": "2026-12-19",
+          "megawatthours": 440584,
+          "gigawatthours": 441
         }
       ]
     }
   },
   "MISO": {
     "latest": {
-      "date": "2026-12-18",
-      "updated": "2026-12-19 16:51",
+      "date": "2026-12-19",
+      "updated": "2026-12-20 17:12",
       "renewables": {
-        "megawatthours": 264931,
-        "gigawatthours": 265,
-        "percent": 13.68,
+        "megawatthours": 540749,
+        "gigawatthours": 541,
+        "percent": 28.02,
         "source": "Renewables"
       },
       "fossil_fuels": {
-        "megawatthours": 1401802,
-        "gigawatthours": 1402,
-        "percent": 72.37,
+        "megawatthours": 1116369,
+        "gigawatthours": 1116,
+        "percent": 57.86,
         "source": "Fossil Fuels"
       },
       "solar": {
-        "megawatthours": 66853,
-        "gigawatthours": 67,
-        "percent": 3.45,
+        "megawatthours": 82634,
+        "gigawatthours": 83,
+        "percent": 4.28,
         "source": "Solar"
       },
       "wind": {
-        "megawatthours": 173910,
-        "gigawatthours": 174,
-        "percent": 8.98,
+        "megawatthours": 438036,
+        "gigawatthours": 438,
+        "percent": 22.7,
         "source": "Wind"
       },
       "hydro": {
-        "megawatthours": 24168,
-        "gigawatthours": 24,
-        "percent": 1.25,
+        "megawatthours": 20079,
+        "gigawatthours": 20,
+        "percent": 1.04,
         "source": "Hydro"
       },
       "nuclear": {
-        "megawatthours": 256513,
-        "gigawatthours": 257,
-        "percent": 13.24,
+        "megawatthours": 259616,
+        "gigawatthours": 260,
+        "percent": 13.45,
         "source": "Nuclear"
       },
       "coal": {
-        "megawatthours": 484343,
-        "gigawatthours": 484,
-        "percent": 25.0,
+        "megawatthours": 403667,
+        "gigawatthours": 404,
+        "percent": 20.92,
         "source": "Coal"
       },
       "natural_gas": {
-        "megawatthours": 917459,
-        "gigawatthours": 917,
-        "percent": 47.36,
+        "megawatthours": 712702,
+        "gigawatthours": 713,
+        "percent": 36.94,
         "source": "Natural Gas"
       },
       "other": {
-        "megawatthours": 13830,
-        "gigawatthours": 14,
-        "percent": 0.71,
+        "megawatthours": 12856,
+        "gigawatthours": 13,
+        "percent": 0.67,
         "source": "Other"
       }
     },
     "history": {
       "total": [
-        {
-          "date": "2026-12-06",
-          "megawatthours": 1667513,
-          "gigawatthours": 1668
-        },
         {
           "date": "2026-12-07",
           "megawatthours": 1804302,
@@ -385,66 +380,71 @@
         },
         {
           "date": "2026-12-18",
-          "megawatthours": 1942509,
-          "gigawatthours": 1943
+          "megawatthours": 1945069,
+          "gigawatthours": 1945
+        },
+        {
+          "date": "2026-12-19",
+          "megawatthours": 1926644,
+          "gigawatthours": 1927
         }
       ]
     }
   },
   "ERCO": {
     "latest": {
-      "date": "2026-12-18",
-      "updated": "2026-12-19 16:51",
+      "date": "2026-12-19",
+      "updated": "2026-12-20 17:12",
       "renewables": {
-        "megawatthours": 485371,
-        "gigawatthours": 485,
-        "percent": 36.89,
+        "megawatthours": 488656,
+        "gigawatthours": 489,
+        "percent": 38.22,
         "source": "Renewables"
       },
       "fossil_fuels": {
-        "megawatthours": 707521,
-        "gigawatthours": 708,
-        "percent": 53.78,
+        "megawatthours": 666999,
+        "gigawatthours": 667,
+        "percent": 52.18,
         "source": "Fossil Fuels"
       },
       "solar": {
-        "megawatthours": 183368,
-        "gigawatthours": 183,
-        "percent": 13.94,
+        "megawatthours": 203743,
+        "gigawatthours": 204,
+        "percent": 15.94,
         "source": "Solar"
       },
       "wind": {
-        "megawatthours": 301571,
-        "gigawatthours": 302,
-        "percent": 22.92,
+        "megawatthours": 284468,
+        "gigawatthours": 284,
+        "percent": 22.25,
         "source": "Wind"
       },
       "hydro": {
-        "megawatthours": 432,
+        "megawatthours": 445,
         "gigawatthours": 0,
         "percent": 0.03,
         "source": "Hydro"
       },
       "nuclear": {
-        "megawatthours": 122659,
+        "megawatthours": 122678,
         "gigawatthours": 123,
-        "percent": 9.32,
+        "percent": 9.6,
         "source": "Nuclear"
       },
       "coal": {
-        "megawatthours": 153232,
-        "gigawatthours": 153,
-        "percent": 11.65,
+        "megawatthours": 165255,
+        "gigawatthours": 165,
+        "percent": 12.93,
         "source": "Coal"
       },
       "natural_gas": {
-        "megawatthours": 554289,
-        "gigawatthours": 554,
-        "percent": 42.13,
+        "megawatthours": 501744,
+        "gigawatthours": 502,
+        "percent": 39.25,
         "source": "Natural Gas"
       },
       "other": {
-        "megawatthours": 36,
+        "megawatthours": 41,
         "gigawatthours": 0,
         "percent": 0.0,
         "source": "Other"
@@ -453,14 +453,9 @@
     "history": {
       "total": [
         {
-          "date": "2026-12-05",
-          "megawatthours": 799587,
-          "gigawatthours": 800
-        },
-        {
           "date": "2026-12-06",
-          "megawatthours": 1212947,
-          "gigawatthours": 1213
+          "megawatthours": 544638,
+          "gigawatthours": 545
         },
         {
           "date": "2026-12-07",
@@ -519,78 +514,78 @@
         },
         {
           "date": "2026-12-18",
-          "megawatthours": 1306205,
+          "megawatthours": 1305869,
           "gigawatthours": 1306
+        },
+        {
+          "date": "2026-12-19",
+          "megawatthours": 1281162,
+          "gigawatthours": 1281
         }
       ]
     }
   },
   "PJM": {
     "latest": {
-      "date": "2026-12-18",
-      "updated": "2026-12-19 16:51",
+      "date": "2026-12-19",
+      "updated": "2026-12-20 17:12",
       "renewables": {
-        "megawatthours": 143447,
-        "gigawatthours": 143,
-        "percent": 5.63,
+        "megawatthours": 208892,
+        "gigawatthours": 209,
+        "percent": 8.44,
         "source": "Renewables"
       },
       "fossil_fuels": {
-        "megawatthours": 1597026,
-        "gigawatthours": 1597,
-        "percent": 62.66,
+        "megawatthours": 1445541,
+        "gigawatthours": 1446,
+        "percent": 58.4,
         "source": "Fossil Fuels"
       },
       "solar": {
-        "megawatthours": 39342,
-        "gigawatthours": 39,
-        "percent": 1.54,
+        "megawatthours": 34737,
+        "gigawatthours": 35,
+        "percent": 1.4,
         "source": "Solar"
       },
       "wind": {
-        "megawatthours": 46922,
-        "gigawatthours": 47,
-        "percent": 1.84,
+        "megawatthours": 126507,
+        "gigawatthours": 127,
+        "percent": 5.11,
         "source": "Wind"
       },
       "hydro": {
-        "megawatthours": 57183,
-        "gigawatthours": 57,
-        "percent": 2.24,
+        "megawatthours": 47648,
+        "gigawatthours": 48,
+        "percent": 1.92,
         "source": "Hydro"
       },
       "nuclear": {
-        "megawatthours": 745435,
-        "gigawatthours": 745,
-        "percent": 29.25,
+        "megawatthours": 746582,
+        "gigawatthours": 747,
+        "percent": 30.16,
         "source": "Nuclear"
       },
       "coal": {
-        "megawatthours": 391066,
-        "gigawatthours": 391,
-        "percent": 15.34,
+        "megawatthours": 340346,
+        "gigawatthours": 340,
+        "percent": 13.75,
         "source": "Coal"
       },
       "natural_gas": {
-        "megawatthours": 1193159,
-        "gigawatthours": 1193,
-        "percent": 46.81,
+        "megawatthours": 1099056,
+        "gigawatthours": 1099,
+        "percent": 44.4,
         "source": "Natural Gas"
       },
       "other": {
-        "megawatthours": 75613,
-        "gigawatthours": 76,
-        "percent": 2.97,
+        "megawatthours": 80424,
+        "gigawatthours": 80,
+        "percent": 3.25,
         "source": "Other"
       }
     },
     "history": {
       "total": [
-        {
-          "date": "2026-12-06",
-          "megawatthours": 2155990,
-          "gigawatthours": 2156
-        },
         {
           "date": "2026-12-07",
           "megawatthours": 2277319,
@@ -648,50 +643,55 @@
         },
         {
           "date": "2026-12-18",
-          "megawatthours": 2546776,
-          "gigawatthours": 2547
+          "megawatthours": 2540705,
+          "gigawatthours": 2541
+        },
+        {
+          "date": "2026-12-19",
+          "megawatthours": 2481002,
+          "gigawatthours": 2481
         }
       ]
     }
   },
   "NYIS": {
     "latest": {
-      "date": "2026-12-18",
-      "updated": "2026-12-19 16:51",
+      "date": "2026-12-19",
+      "updated": "2026-12-20 17:12",
       "renewables": {
-        "megawatthours": 104290,
-        "gigawatthours": 104,
-        "percent": 27.31,
+        "megawatthours": 87929,
+        "gigawatthours": 88,
+        "percent": 25.26,
         "source": "Renewables"
       },
       "fossil_fuels": {
-        "megawatthours": 192924,
-        "gigawatthours": 193,
-        "percent": 50.52,
+        "megawatthours": 174452,
+        "gigawatthours": 174,
+        "percent": 50.12,
         "source": "Fossil Fuels"
       },
       "solar": {
-        "megawatthours": 1270,
-        "gigawatthours": 1,
-        "percent": 0.33,
+        "megawatthours": 1841,
+        "gigawatthours": 2,
+        "percent": 0.53,
         "source": "Solar"
       },
       "wind": {
-        "megawatthours": 22975,
-        "gigawatthours": 23,
-        "percent": 6.02,
+        "megawatthours": 8356,
+        "gigawatthours": 8,
+        "percent": 2.4,
         "source": "Wind"
       },
       "hydro": {
-        "megawatthours": 80045,
-        "gigawatthours": 80,
-        "percent": 20.96,
+        "megawatthours": 77732,
+        "gigawatthours": 78,
+        "percent": 22.33,
         "source": "Hydro"
       },
       "nuclear": {
-        "megawatthours": 80918,
-        "gigawatthours": 81,
-        "percent": 21.19,
+        "megawatthours": 81540,
+        "gigawatthours": 82,
+        "percent": 23.42,
         "source": "Nuclear"
       },
       "coal": {
@@ -701,25 +701,20 @@
         "source": "Coal"
       },
       "natural_gas": {
-        "megawatthours": 192924,
-        "gigawatthours": 193,
-        "percent": 50.52,
+        "megawatthours": 174452,
+        "gigawatthours": 174,
+        "percent": 50.12,
         "source": "Natural Gas"
       },
       "other": {
-        "megawatthours": 3714,
+        "megawatthours": 4182,
         "gigawatthours": 4,
-        "percent": 0.97,
+        "percent": 1.2,
         "source": "Other"
       }
     },
     "history": {
       "total": [
-        {
-          "date": "2026-12-06",
-          "megawatthours": 319784,
-          "gigawatthours": 320
-        },
         {
           "date": "2026-12-07",
           "megawatthours": 354769,
@@ -777,50 +772,55 @@
         },
         {
           "date": "2026-12-18",
-          "megawatthours": 383010,
-          "gigawatthours": 383
+          "megawatthours": 382140,
+          "gigawatthours": 382
+        },
+        {
+          "date": "2026-12-19",
+          "megawatthours": 347647,
+          "gigawatthours": 348
         }
       ]
     }
   },
   "ISNE": {
     "latest": {
-      "date": "2026-12-18",
-      "updated": "2026-12-19 16:51",
+      "date": "2026-12-19",
+      "updated": "2026-12-20 17:12",
       "renewables": {
-        "megawatthours": 36978,
-        "gigawatthours": 37,
-        "percent": 13.68,
+        "megawatthours": 37617,
+        "gigawatthours": 38,
+        "percent": 15.22,
         "source": "Renewables"
       },
       "fossil_fuels": {
-        "megawatthours": 130040,
-        "gigawatthours": 130,
-        "percent": 48.12,
+        "megawatthours": 108429,
+        "gigawatthours": 108,
+        "percent": 43.88,
         "source": "Fossil Fuels"
       },
       "solar": {
-        "megawatthours": 4078,
+        "megawatthours": 3670,
         "gigawatthours": 4,
-        "percent": 1.51,
+        "percent": 1.49,
         "source": "Solar"
       },
       "wind": {
-        "megawatthours": 10373,
-        "gigawatthours": 10,
-        "percent": 3.84,
+        "megawatthours": 12314,
+        "gigawatthours": 12,
+        "percent": 4.98,
         "source": "Wind"
       },
       "hydro": {
-        "megawatthours": 22527,
-        "gigawatthours": 23,
-        "percent": 8.34,
+        "megawatthours": 21633,
+        "gigawatthours": 22,
+        "percent": 8.75,
         "source": "Hydro"
       },
       "nuclear": {
-        "megawatthours": 86608,
-        "gigawatthours": 87,
-        "percent": 32.05,
+        "megawatthours": 84344,
+        "gigawatthours": 84,
+        "percent": 34.13,
         "source": "Nuclear"
       },
       "coal": {
@@ -830,25 +830,20 @@
         "source": "Coal"
       },
       "natural_gas": {
-        "megawatthours": 126401,
-        "gigawatthours": 126,
-        "percent": 46.78,
+        "megawatthours": 108019,
+        "gigawatthours": 108,
+        "percent": 43.71,
         "source": "Natural Gas"
       },
       "other": {
-        "megawatthours": 20226,
-        "gigawatthours": 20,
-        "percent": 7.49,
+        "megawatthours": 17122,
+        "gigawatthours": 17,
+        "percent": 6.93,
         "source": "Other"
       }
     },
     "history": {
       "total": [
-        {
-          "date": "2026-12-06",
-          "megawatthours": 269186,
-          "gigawatthours": 269
-        },
         {
           "date": "2026-12-07",
           "megawatthours": 282197,
@@ -906,78 +901,78 @@
         },
         {
           "date": "2026-12-18",
-          "megawatthours": 267063,
-          "gigawatthours": 267
+          "megawatthours": 259977,
+          "gigawatthours": 260
+        },
+        {
+          "date": "2026-12-19",
+          "megawatthours": 246701,
+          "gigawatthours": 247
         }
       ]
     }
   },
   "SWPP": {
     "latest": {
-      "date": "2026-12-18",
-      "updated": "2026-12-19 16:51",
+      "date": "2026-12-19",
+      "updated": "2026-12-20 17:12",
       "renewables": {
-        "megawatthours": 344310,
-        "gigawatthours": 344,
-        "percent": 39.35,
+        "megawatthours": 460917,
+        "gigawatthours": 461,
+        "percent": 55.73,
         "source": "Renewables"
       },
       "fossil_fuels": {
-        "megawatthours": 480077,
-        "gigawatthours": 480,
-        "percent": 54.87,
+        "megawatthours": 315816,
+        "gigawatthours": 316,
+        "percent": 38.19,
         "source": "Fossil Fuels"
       },
       "solar": {
-        "megawatthours": 18432,
-        "gigawatthours": 18,
-        "percent": 2.11,
+        "megawatthours": 19687,
+        "gigawatthours": 20,
+        "percent": 2.38,
         "source": "Solar"
       },
       "wind": {
-        "megawatthours": 311377,
-        "gigawatthours": 311,
-        "percent": 35.59,
+        "megawatthours": 429114,
+        "gigawatthours": 429,
+        "percent": 51.88,
         "source": "Wind"
       },
       "hydro": {
-        "megawatthours": 14501,
-        "gigawatthours": 15,
-        "percent": 1.66,
+        "megawatthours": 12116,
+        "gigawatthours": 12,
+        "percent": 1.46,
         "source": "Hydro"
       },
       "nuclear": {
-        "megawatthours": 48593,
+        "megawatthours": 48709,
         "gigawatthours": 49,
-        "percent": 5.55,
+        "percent": 5.89,
         "source": "Nuclear"
       },
       "coal": {
-        "megawatthours": 244839,
-        "gigawatthours": 245,
-        "percent": 27.98,
+        "megawatthours": 177910,
+        "gigawatthours": 178,
+        "percent": 21.51,
         "source": "Coal"
       },
       "natural_gas": {
-        "megawatthours": 235238,
-        "gigawatthours": 235,
-        "percent": 26.88,
+        "megawatthours": 137906,
+        "gigawatthours": 138,
+        "percent": 16.67,
         "source": "Natural Gas"
       },
       "other": {
-        "megawatthours": 2025,
+        "megawatthours": 1608,
         "gigawatthours": 2,
-        "percent": 0.23,
+        "percent": 0.19,
         "source": "Other"
       }
     },
     "history": {
       "total": [
-        {
-          "date": "2026-12-06",
-          "megawatthours": 776955,
-          "gigawatthours": 777
-        },
         {
           "date": "2026-12-07",
           "megawatthours": 810427,
@@ -1035,8 +1030,13 @@
         },
         {
           "date": "2026-12-18",
-          "megawatthours": 874243,
-          "gigawatthours": 874
+          "megawatthours": 873294,
+          "gigawatthours": 873
+        },
+        {
+          "date": "2026-12-19",
+          "megawatthours": 823281,
+          "gigawatthours": 823
         }
       ]
     }
